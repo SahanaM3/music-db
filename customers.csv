@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,country,city
+1,John,Smith,john.smith@example.com,USA,Seattle
+2,Maria,Garcia,maria.garcia@example.com,Spain,Madrid
+3,Wei,Zhang,wei.zhang@example.com,China,Beijing
+4,Priya,Kumar,priya.kumar@example.com,India,Mumbai

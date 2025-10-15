@@ -1,0 +1,6 @@
+track_id,name,album_id,genre_id,milliseconds
+1,Rock Song A,1,1,210000
+2,Rock Ballad,1,1,250000
+3,Jazz Improvisation,2,2,300000
+4,Smooth Groove,2,2,230000
+5,Pop Hit,3,3,200000
